@@ -1,0 +1,14 @@
+streamlit
+PyMuPDF
+qrcode
+PyPDF2
+pytesseract
+fitz
+opencv-python
+numpy
+Pillow
+reportlab
+python-docx
+streamlit-sortables
+pdf2image
+img2pdf
